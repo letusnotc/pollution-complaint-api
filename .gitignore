@@ -1,0 +1,25 @@
+# Virtual environments
+venv/
+env/
+.env
+
+# Python compilation files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Uploads and Outputs (ignore contents but keep directory structure)
+uploads/
+outputs/
+!uploads/.gitkeep
+!outputs/.gitkeep
+
+# Ignore test media files
+*.mp4
+*.mov
+*.avi
+*.jpg
+*.jpeg
+*.png
+!README.md
